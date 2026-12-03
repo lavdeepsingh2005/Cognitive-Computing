@@ -1,0 +1,7 @@
+tensorflow
+gradio
+opencv-python-headless
+scikit-learn
+seaborn
+matplotlib
+pandas

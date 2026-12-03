@@ -1,0 +1,5 @@
+UCS420 Lab Assignment 9
+
+Project 1: Medicine_Label_Assistant/Medicine_Label_Assistant.ipynb
+Project 2: Emotion_Aware_Assistant/Emotion_Aware_Assistant.ipynb
+Each project includes README, requirements, and a Python source export.
