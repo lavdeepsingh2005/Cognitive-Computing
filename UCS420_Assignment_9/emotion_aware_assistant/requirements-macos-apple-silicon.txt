@@ -1,0 +1,7 @@
+streamlit>=1.36,<2
+tensorflow>=2.16,<2.19
+opencv-python-headless>=4.9
+numpy>=1.26
+pandas>=2.1
+Pillow>=10
+scikit-learn>=1.3

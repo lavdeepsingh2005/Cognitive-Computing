@@ -1,0 +1,8 @@
+{
+  "title": "Cognitive Computing Lab Assignment 9",
+  "projects": [
+    "Medicine Bottle Label Reader (Tesseract OCR)",
+    "Emotion-Aware Cognitive Assistant (FER-2013 CNN)"
+  ],
+  "python_recommended": "3.10 or 3.11"
+}
